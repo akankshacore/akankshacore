@@ -51,7 +51,7 @@
 
 <br/>
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=akankshacore&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com/?user=akankshacore&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
